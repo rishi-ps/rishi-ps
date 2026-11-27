@@ -54,7 +54,7 @@ I care about getting the answer *right*, not just fast. That means asking good q
 Plus **dbt** for data modeling and **statsmodels** for statistics.
 
 ### 🌊 Off the clock
-When I'm not wrangling data, you'll find me at the gym, working through playlists from every genre, or wandering around some coastal town I haven't been to yet.
+When I'm not wrangling data, you'll find me at the gym, working through playlists from every genre, or looking to explore the next coastal town. 
 
 ### 📫 Say hi
 I'm always happy to collaborate and learn. Feel free to reach out!
