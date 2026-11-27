@@ -57,7 +57,7 @@ Plus **dbt** for data modeling and **statsmodels** for statistics.
 When I'm not wrangling data, you'll find me at the gym, working through playlists from every genre, or wandering around some coastal town I haven't been to yet.
 
 ### 📫 Say hi
-I'm always happy to chat about data, analytics, or a good dashboard.
+I'm always happy to collaborate and learn. Feel free to reach out!
 
 [Website](https://rishi-ps.github.io) · [LinkedIn](https://www.linkedin.com/in/rishi-sivakumar) · [Email](mailto:rishi.parth21@gmail.com)
 
